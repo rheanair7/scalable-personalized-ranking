@@ -1,0 +1,14 @@
+data/raw/
+data/processed/
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+.venv/
+venv/
+*.pt
+*.npy
+*.pkl
+wandb/
+.ipynb_checkpoints/
+faiss_index/
